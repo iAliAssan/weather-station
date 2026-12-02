@@ -1,0 +1,52 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# production
+/build
+
+# environment — NEVER commit real secrets (.env.example is the template)
+.env
+.env.local
+.env.*.local
+
+# database (local dev SQLite files)
+/db/*.db
+/db/*.db-journal
+
+# logs
+*.log
+dev.log
+server.log
+
+# misc
+.DS_Store
+*.pem
+
+# vercel
+.vercel
+
+# sandbox/platform tooling (not part of the product)
+/.zscripts/
+/Caddyfile
+/skills/
+/upload/
+/download/
+/.claude
+.z-ai-config
+local-*
+prompt
+examples/
+
+# Community report uploads (runtime data, not in git)
+uploads/
